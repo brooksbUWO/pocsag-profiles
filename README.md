@@ -27,3 +27,7 @@ Readers can ignore fields they do not use. Add optional fields without changing 
 1. Add a county JSON file to its state directory under `US/`.
 2. Add its label and path to the `counties` list in the state index.
 
+## License
+
+The profiles are available under the Creative Commons Attribution-NonCommercial 4.0 International license. See [LICENSE](LICENSE). For commercial use, request permission through the [repository issues](https://github.com/brooksbUWO/pocsag-profiles/issues).
+
