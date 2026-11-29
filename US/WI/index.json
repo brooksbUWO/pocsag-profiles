@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "state": "WI",
+  "counties": [
+    { "label": "Dane County, WI", "path": "US/WI/dane-wi.json" },
+    { "label": "Green Lake County, WI", "path": "US/WI/green-lake-wi.json" },
+    { "label": "Winnebago County, WI", "path": "US/WI/winnebago-wi.json" }
+  ]
+}

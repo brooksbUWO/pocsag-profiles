@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "profiles": {
+    "green_lake": {
+      "label": "Green Lake County, WI",
+      "frequencies_mhz": [
+        155.955
+      ]
+    }
+  }
+}

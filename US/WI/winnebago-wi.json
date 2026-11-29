@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "profiles": {
+    "winnebago": {
+      "label": "Winnebago County, WI",
+      "frequencies_mhz": [
+        154.19,
+        158.775,
+        461.6125,
+        462.425,
+        462.45,
+        464.5
+      ]
+    }
+  }
+}
